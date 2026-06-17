@@ -1,0 +1,15 @@
+[Unit]
+Description=Gunicorn daemon for Django application
+After=network.target
+
+[Service]
+User=ubuntu
+Group=www-data
+WorkingDirectory=/dj/social_media
+ExecStart=/dj/social_media/venv/bin/gunicorn \
+          --workers 3 \
+          --bind unix:/dj/social_media/social.sock \
+          social_media.wsgi:application
+
+[Install]
+WantedBy=multi-user.target
