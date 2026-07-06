@@ -1,10 +1,6 @@
 # 🚀 Django Application Deployment on AWS EC2
 
-A complete production deployment of a Django-based Social Media Web Application on AWS EC2 using **Gunicorn**, **Nginx**, **Route 53**, and **SSL (Let's Encrypt)**.
-
-🌐 **Live URL:** [clouddevopspro.online](https://clouddevopspro.online)
-
----
+A complete production deployment of a Django-based Social Media Web Application on AWS EC2 using **Gunicorn**, **Nginx**, **Route 53**, and **SSL (Let's Encrypt)**
 
 ## 🏗️ Architecture
 
